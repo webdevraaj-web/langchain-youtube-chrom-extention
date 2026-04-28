@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  width: 320px;
+  padding: 10px;
+}
+
+#thumbnail {
+  width: 100%;
+  border-radius: 8px;
+}
+
+#title {
+  font-size: 14px;
+  margin: 5px 0 10px;
+}
+
+button {
+  width: 100%;
+  padding: 8px;
+  cursor: pointer;
+}
+.ac_buttons input {
+    border: 1px solid #808080;
+    border-radius: 4px;
+    padding: 8px 10px;
+}
+
+input#prompt:focus-visible {
+    outline: none;
+}
+
+#output {
+  font-size: 13px;
+  white-space: pre-wrap;
+}
+.ac_buttons button {
+    border: unset;
+    font-size: 12px;
+    text-transform: uppercase;
+    background: #CDDC39;
+    border-radius: 4px;
+}
+
+.ac_buttons
+ {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: 1fr 20% 10%;
+    margin-bottom: 10px;
+}
+ 
